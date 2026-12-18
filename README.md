@@ -2,7 +2,7 @@
 
 **QA Engineer | Test Automation | Quality Engineering | ISTQB® CTFL**
 
-I have 6+ years of experience in software quality assurance, with a focus on risk-based testing, reliable automation, defect prevention and evidence-led release decisions. I approach quality from both the user and engineering perspectives: understanding business risks, designing meaningful tests and building maintainable feedback loops into delivery.
+I have 7+ years of experience in software quality assurance, with a focus on risk-based testing, reliable automation, defect prevention and evidence-led release decisions. I approach quality from both the user and engineering perspectives: understanding business risks, designing meaningful tests and building maintainable feedback loops into delivery.
 
 ## Featured projects
 
