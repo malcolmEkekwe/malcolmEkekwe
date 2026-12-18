@@ -1,25 +1,49 @@
-# QA Engineer Portfolio
+# Malcolm Ekekwe
 
-Welcome to my QA portfolio focused on software testing of the ShopStack e‑commerce application. I specialize in test design, documentation, and defect reporting. Below you'll find links to repositories that showcase my work on test cases, bug reports, regression suites, UAT checklists, and more.
+**QA Engineer | Test Automation | Quality Engineering | ISTQB® CTFL**
 
-## Key Skills
-- Manual test design for web and mobile applications
-- Defect reporting with clear reproduction steps and evidence
-- Requirements traceability and coverage analysis
-- Regression and UAT planning and execution
-- Exploratory testing with structured session charters
+I have 6+ years of experience in software quality assurance, with a focus on risk-based testing, reliable automation, defect prevention and evidence-led release decisions. I approach quality from both the user and engineering perspectives: understanding business risks, designing meaningful tests and building maintainable feedback loops into delivery.
 
-## Pinned Repositories
-- **qa-test-cases** – Manual test cases for core modules of the ShopStack app
-- **qa-bug-reports** – Example defect reports with steps to reproduce
-- **qa-traceability-matrix** – Linking requirements, test cases, and defects
-- **qa-regression-suite** – Regression and smoke test suites for releases
-- **qa-uat-checklists** – UAT checklists and acceptance criteria
-- **qa-test-reports** – Test execution summaries and defect metrics
-- **qa-exploratory-sessions** – Notes from exploratory testing sessions
+## Featured projects
 
-## Automation
+### [Playwright & TypeScript — Test Automation Framework](https://github.com/malcolmEkekwe/playwright-typescript-framework)
 
-In addition to manual testing artefacts, this portfolio includes a lean set of Playwright tests under the [`qa-playwright-tests`](https://github.com/malcolmEkekwe/qa-playwright-tests) repository. These tests automate smoke and core regression scenarios such as login, searching products, adding items to the cart and completing a checkout. The automation suite is intentionally lightweight for v1 and is designed to grow alongside the manual artefacts. Continuous integration runs the suite across Chromium, Firefox and WebKit, with HTML reports generated for each run.
+[![Quality checks](https://github.com/malcolmEkekwe/playwright-typescript-framework/actions/workflows/quality.yml/badge.svg)](https://github.com/malcolmEkekwe/playwright-typescript-framework/actions/workflows/quality.yml)
 
-Feel free to explore each repository to see detailed artifacts and documentation.
+A reproducible automation framework for Northstar Supply, a controlled e-commerce application covering UI, API, accessibility and critical business rules.
+
+**55/55 hosted test executions passed · 7/7 CI jobs passed · 84/84 repeated executions passed**
+
+- Strict TypeScript, typed fixtures, page objects, isolated state and Zod API contracts.
+- Chromium, Firefox, WebKit and emulated mobile coverage; axe-core accessibility checks.
+- Boundary testing, independent pricing assertions, authorization, checkout and session isolation.
+- GitHub Actions matrix, actionable failure artifacts and verified intentional-defect detection.
+
+[Framework architecture](https://github.com/malcolmEkekwe/playwright-typescript-framework#architecture) · [CI evidence](https://github.com/malcolmEkekwe/playwright-typescript-framework/actions/runs/50222242508) · [Test strategy](https://github.com/malcolmEkekwe/playwright-typescript-framework/blob/main/docs/test-strategy.md)
+
+### [Manual QA Engineering — Test Design & Exploratory Assessment](https://github.com/malcolmEkekwe/manual-qa-testing-portfolio)
+
+A risk-based case study of Northstar Supply with human-executable test specifications, guided browser-assisted execution, requirements traceability and reproducible findings.
+
+**21 scenarios · 20 passed · 1 confirmed defect · 1 UX observation · 4 exploratory charters**
+
+- Equivalence partitioning, boundary-value analysis, decision tables and state-transition testing.
+- Prioritized test cases, independent expected results, execution records and release criteria.
+- Cross-browser defect reproduction, severity and priority assessment, and screenshot evidence.
+- Importable CSV test cases and execution records for test management workflows.
+
+[Test plan](https://github.com/malcolmEkekwe/manual-qa-testing-portfolio/blob/main/docs/test-plan.md) · [Test design](https://github.com/malcolmEkekwe/manual-qa-testing-portfolio/blob/main/docs/test-design.md) · [Defect evidence](https://github.com/malcolmEkekwe/manual-qa-testing-portfolio/blob/main/docs/findings.md)
+
+## Engineering toolkit
+
+| Area | Technologies & practices |
+| --- | --- |
+| Automation | TypeScript, Playwright, C#, Selenium, Robot Framework |
+| API & data | REST, Postman, Swagger, SQL, schema validation |
+| Quality engineering | Risk-based testing, exploratory testing, regression, UAT, accessibility, traceability |
+| Delivery | Git, GitHub Actions, Azure DevOps, CI/CD, release readiness |
+| Test management | Jira, Azure Test Plans, TestRail, defect triage, test reporting |
+
+## Additional QA documentation
+
+ShopStack sample artifacts: [Test cases](https://github.com/malcolmEkekwe/qa-test-cases) · [Bug reports](https://github.com/malcolmEkekwe/qa-bug-reports) · [Traceability](https://github.com/malcolmEkekwe/qa-traceability-matrix) · [Regression](https://github.com/malcolmEkekwe/qa-regression-suite) · [UAT](https://github.com/malcolmEkekwe/qa-uat-checklists) · [Test reports](https://github.com/malcolmEkekwe/qa-test-reports) · [Exploratory sessions](https://github.com/malcolmEkekwe/qa-exploratory-sessions)
