@@ -34,13 +34,29 @@ A risk-based case study of Northstar Supply with human-executable test specifica
 
 [Test plan](https://github.com/malcolmEkekwe/manual-qa-testing-portfolio/blob/main/docs/test-plan.md) · [Test design](https://github.com/malcolmEkekwe/manual-qa-testing-portfolio/blob/main/docs/test-design.md) · [Defect evidence](https://github.com/malcolmEkekwe/manual-qa-testing-portfolio/blob/main/docs/findings.md)
 
+### [Agentic AI Quality Engineering — QA Triage Agent](https://github.com/malcolmEkekwe/qa-triage-agent)
+
+[![QA triage quality gate](https://github.com/malcolmEkekwe/qa-triage-agent/actions/workflows/quality.yml/badge.svg)](https://github.com/malcolmEkekwe/qa-triage-agent/actions/workflows/quality.yml)
+
+An evidence-grounded Python agent for investigating test failures, structured model output validation, and human-reviewed QA triage.
+
+**60/60 automated checks passed · 95.1% line coverage · 33/33 offline baseline cases matched**
+
+- Typed Pydantic contracts, bounded evidence inspection, and a structured OpenAI Responses API adapter.
+- Playwright JSON and trace ingestion, evidence grounding, and redaction.
+- Model-output fault injection, fabricated-citation rejection, and uncertainty escalation.
+- Labeled evaluation dataset, reproducible offline quality gate, and digest-bound human review receipts.
+
+[Architecture](https://github.com/malcolmEkekwe/qa-triage-agent/blob/main/docs/architecture.md) · [Evaluation evidence](https://github.com/malcolmEkekwe/qa-triage-agent/blob/main/evidence/baseline-evaluation.json) · [Security & review](https://github.com/malcolmEkekwe/qa-triage-agent/blob/main/docs/security-review.md)
+
 ## Engineering toolkit
 
 | Area | Technologies & practices |
 | --- | --- |
-| Automation | TypeScript, Playwright, C#, Selenium, Robot Framework |
+| Automation | TypeScript, Python, Playwright, Pytest, C#, Selenium, Robot Framework |
 | API & data | REST, Postman, Swagger, SQL, schema validation |
 | Quality engineering | Risk-based testing, exploratory testing, regression, UAT, accessibility, traceability |
+| AI quality engineering | Agentic AI, LLM evaluation, structured output validation, evidence grounding, human review |
 | Delivery | Git, GitHub Actions, Azure DevOps, CI/CD, release readiness |
 | Test management | Jira, Azure Test Plans, TestRail, defect triage, test reporting |
 
